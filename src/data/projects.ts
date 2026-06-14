@@ -22,6 +22,16 @@ export const projects: Project[] = [
     }
   },
   {
+    id: 'ohmer',
+    name: 'Ohmer',
+    description: 'Ohmer is an AI-powered real estate mobile app that helps users discover, analyze, and manage properties more efficiently. It provides smart property recommendations, neighborhood insights, and market data to support better buying, renting, and investment decisions in a single streamlined platform.',
+    techStack: ['React Native', 'Firebase', 'Node.js', 'ZumRails'],
+    links: {
+      appStore: 'https://apps.apple.com/us/app/ohmer/id6737749613',
+      googlePlay: 'https://play.google.com/store/apps/details?id=com.ohmer.android'
+    }
+  },
+  {
     id: 'kno',
     name: 'KNO',
     description: 'KNO simplifies the way professionals, clients and personal contacts stay connected in a world where people frequently change jobs, locations and communication channels.',
