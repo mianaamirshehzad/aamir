@@ -11,6 +11,8 @@
   --color-card-bg: var(--color-card-bg);
   --color-card-hover: var(--color-card-hover);
   --color-accent-border: var(--color-accent-border);
+
+  --shadow-card: 0 24px 48px -20px color-mix(in srgb, var(--color-page-text) 18%, transparent);
 }
 
 :root {

@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { FiArrowUpRight, FiExternalLink, FiGlobe, FiLock, FiSmartphone, FiYoutube } from 'react-icons/fi'
 import { FaAppStore, FaGooglePlay } from 'react-icons/fa'
 import { projects, type ProjectCategory } from '../data/projects'
+import { TiltCard } from '../components/TiltCard'
 
 const categories: { id: ProjectCategory; label: string; icon: ReactNode }[] = [
   { id: 'mobile', label: 'Mobile Apps', icon: <FiSmartphone className="text-sm" /> },
@@ -178,11 +179,11 @@ export function Projects() {
                 )
 
                 return (
-                  <motion.div
-                    key={project.id}
-                    variants={cardVariants}
-                    className="flex flex-col justify-between p-8 border border-page-border rounded-2xl bg-card-bg hover:border-page-text transition-all duration-300 group shadow-sm"
-                  >
+                  <TiltCard key={project.id} className="h-full">
+                    <motion.div
+                      variants={cardVariants}
+                      className="h-full flex flex-col justify-between p-8 border border-page-border rounded-2xl bg-card-bg hover:border-page-text transition-all duration-300 group shadow-sm hover:shadow-card"
+                    >
                     <div>
                       {project.links?.youtube && (
                         <div className="relative aspect-video overflow-hidden rounded-xl border border-page-border mb-6 bg-page-bg">
@@ -281,8 +282,9 @@ export function Projects() {
                       </div>
                     </div>
                   </motion.div>
-                )
-              })}
+                </TiltCard>
+              )
+            })}
             </motion.div>
           </AnimatePresence>
         </div>

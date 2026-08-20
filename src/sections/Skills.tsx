@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { skills } from '../data/skills'
+import { TiltCard } from '../components/TiltCard'
 
 export function Skills() {
 
@@ -58,11 +59,11 @@ export function Skills() {
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {skills.map((skillGroup, idx) => (
-            <motion.div
-              key={idx}
-              variants={columnVariants}
-              className="p-8 border border-page-border rounded-2xl bg-card-bg text-left hover:border-page-text transition-all duration-300 shadow-sm"
-            >
+            <TiltCard key={idx} className="h-full">
+              <motion.div
+                variants={columnVariants}
+                className="h-full p-8 border border-page-border rounded-2xl bg-card-bg text-left hover:border-page-text transition-all duration-300 shadow-sm hover:shadow-card"
+              >
               {/* Category Title */}
               <h3 className="font-display text-lg font-bold text-page-text mb-6 pb-3 border-b border-page-border/50">
                 {skillGroup.category}
@@ -81,7 +82,8 @@ export function Skills() {
                   </motion.span>
                 ))}
               </div>
-            </motion.div>
+              </motion.div>
+            </TiltCard>
           ))}
         </motion.div>
       </div>

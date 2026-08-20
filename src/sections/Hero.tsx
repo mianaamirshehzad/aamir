@@ -1,7 +1,9 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { motion } from 'framer-motion'
 import { FiLinkedin, FiGithub, FiTwitter, FiArrowRight } from 'react-icons/fi'
 import profileImgPath from '../assets/hero.jpg'
+
+const HeroScene = lazy(() => import('../components/HeroScene').then((m) => ({ default: m.HeroScene })))
 
 
 export function Hero() {
@@ -156,7 +158,12 @@ export function Hero() {
           transition={{ duration: 0.6, ease: 'easeOut', delay: 0.2 }}
         >
           <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full border border-page-border p-2 bg-page-bg shadow-sm">
-            <div className="w-full h-full rounded-full overflow-hidden border border-page-border flex items-center justify-center bg-card-bg">
+            <div aria-hidden className="absolute -inset-16 sm:-inset-20">
+              <Suspense fallback={null}>
+                <HeroScene />
+              </Suspense>
+            </div>
+            <div className="relative z-10 w-full h-full rounded-full overflow-hidden border border-page-border flex items-center justify-center bg-card-bg">
               {!imageError ? (
                 <img
                   src={profileImgPath}
