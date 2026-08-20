@@ -6,7 +6,8 @@ import { FiSend, FiCheckCircle, FiAlertCircle, FiLinkedin, FiGithub, FiTwitter }
 // CONFIGURATION: Replace this placeholder ID with your actual Formspree ID.
 // Create a form at https://formspree.io/ to get your ID.
 // ============================================================================
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xoqpewny' 
+// const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xoqpewny' 
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mqeownnj' 
 
 export function Contact() {
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')

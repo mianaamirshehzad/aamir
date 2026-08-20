@@ -1,12 +1,14 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { FiLinkedin, FiGithub, FiTwitter, FiArrowRight } from 'react-icons/fi'
+import profileImgPath from '../assets/hero.jpg'
+
 
 export function Hero() {
   const [imageError, setImageError] = useState(false)
 
   // Use import.meta.env.BASE_URL to resolve paths correctly in production and local dev
-  const profileImgPath = `${import.meta.env.BASE_URL}profile.jpg`
+  // const profileImgPath = `${import.meta.env.BASE_URL}profile.jpg`
   
 
   const containerVariants = {
