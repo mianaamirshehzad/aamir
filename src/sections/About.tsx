@@ -59,13 +59,13 @@ export function About() {
             variants={fadeIn}
           >
             <h3 className="font-display text-xl sm:text-2xl font-semibold text-page-text">
-              Software engineering across the full stack.
+              Software Engineering across the Full-Stack.
             </h3>
             <p className="font-sans text-page-muted leading-relaxed">
               I am a software engineer with 4+ years of experience building production software across the stack — web applications, mobile applications, backend services, REST APIs, database integration, authentication, and third-party integrations. I work primarily with React, React Native, TypeScript, and the Node.js ecosystem.
             </p>
             <p className="font-sans text-page-muted leading-relaxed">
-              I understand a feature from the UI layer through the API, business logic, database, and deployment. My work covers clean, modular architecture, state management, performance optimization, and debugging and maintaining existing applications — always with a production-focused mindset.
+              I understand a feature from the UI layer through the API, business logic, database, and deployment. My work covers clean, modular architecture, state management, performance optimization, and debugging and maintaining existing applications, always with a production-focused mindset.
             </p>
             <div className="pt-4 flex flex-wrap gap-4">
               <span className="px-3.5 py-1 text-xs font-medium text-page-muted border border-page-border rounded-full bg-card-bg">
