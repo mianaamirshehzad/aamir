@@ -5,17 +5,17 @@ export function About() {
     {
       title: '4+ Years',
       label: 'Experience',
-      description: 'Building mobile & web applications.',
-    },
-    {
-      title: 'React Native',
-      label: 'Specialist',
-      description: 'Native iOS & Android cross-platform solutions.',
+      description: 'Shipping mobile & web applications.',
     },
     {
       title: 'Full Stack',
-      label: 'Engineer',
-      description: 'Backend integrations, API services, and Node.js.',
+      label: 'Development',
+      description: 'Frontend, backend services, REST APIs, and databases.',
+    },
+    {
+      title: 'Mobile',
+      label: 'Engineering',
+      description: 'React Native apps for iOS & Android.',
     },
     {
       title: 'Remote',
@@ -59,23 +59,23 @@ export function About() {
             variants={fadeIn}
           >
             <h3 className="font-display text-xl sm:text-2xl font-semibold text-page-text">
-              Engineering with precision and scalability in mind.
+              Software engineering across the full stack.
             </h3>
             <p className="font-sans text-page-muted leading-relaxed">
-              I am a software engineer focused on building highly polished, high-performance mobile and web experiences. With 4+ years of hands-on expertise in React Native, TypeScript, and the Node.js ecosystem, I help organizations turn product ideas into reality.
+              I am a software engineer with 4+ years of experience building production software across the stack — web applications, mobile applications, backend services, REST APIs, database integration, authentication, and third-party integrations. I work primarily with React, React Native, TypeScript, and the Node.js ecosystem.
             </p>
             <p className="font-sans text-page-muted leading-relaxed">
-              My philosophy centers around clean folder structures, robust folder architectures, and writing modular, maintainable code. I bridge the gap between design concepts and production-level applications, ensuring both recruiters and freelance clients receive software engineered to last.
+              I understand a feature from the UI layer through the API, business logic, database, and deployment. My work covers clean, modular architecture, state management, performance optimization, and debugging and maintaining existing applications — always with a production-focused mindset.
             </p>
             <div className="pt-4 flex flex-wrap gap-4">
               <span className="px-3.5 py-1 text-xs font-medium text-page-muted border border-page-border rounded-full bg-card-bg">
                 Clean Architecture
               </span>
               <span className="px-3.5 py-1 text-xs font-medium text-page-muted border border-page-border rounded-full bg-card-bg">
-                TypeScript Enthusiast
+                TypeScript
               </span>
               <span className="px-3.5 py-1 text-xs font-medium text-page-muted border border-page-border rounded-full bg-card-bg">
-                User-Centric UI
+                Production Focused
               </span>
             </div>
           </motion.div>

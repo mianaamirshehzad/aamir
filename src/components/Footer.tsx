@@ -9,7 +9,7 @@ export function Footer() {
         {/* Branding & Role */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left">
           <span className="font-display font-bold text-lg text-page-text">Aamir Shehzad</span>
-          <span className="font-sans text-xs tracking-wider text-page-muted uppercase mt-0.5">React Native Engineer</span>
+          <span className="font-sans text-xs tracking-wider text-page-muted uppercase mt-0.5">Software Engineer</span>
         </div>
 
         {/* Social Links */}

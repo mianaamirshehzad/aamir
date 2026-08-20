@@ -63,7 +63,7 @@ export function Hero() {
             variants={itemVariants}
             className="px-3.5 py-1 text-xs font-semibold tracking-wider text-page-muted uppercase border border-page-border rounded-full bg-card-bg mb-6"
           >
-            React Native Specialist
+            Software Engineer
           </motion.span>
 
           {/* Headline */}
@@ -79,7 +79,7 @@ export function Hero() {
             variants={itemVariants}
             className="font-display text-2xl sm:text-3xl text-page-muted font-medium mb-6"
           >
-            React Native Engineer
+            Software Engineer
           </motion.h2>
 
           {/* Description */}
@@ -87,10 +87,10 @@ export function Hero() {
             variants={itemVariants}
             className="font-sans text-base sm:text-lg text-page-muted max-w-xl mb-8 leading-relaxed"
           >
-            Building scalable mobile and web applications with React Native, Node.js, and modern architecture practices.
+            I build reliable software across the frontend, backend, and mobile stack.
             <br />
             <br />
-            Helping teams transform AI-generated prototypes into production-ready software.
+            From user interfaces and mobile applications to backend services, APIs, databases, authentication, and third-party integrations, I design and develop complete products end to end.
           </motion.p>
 
           {/* CTAs */}

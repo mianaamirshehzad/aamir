@@ -10,11 +10,6 @@ interface ServiceItem {
 export function Services() {
   const services: ServiceItem[] = [
     {
-      icon: <FiSmartphone className="text-2xl text-page-text" />,
-      title: 'React Native Development',
-      description: 'Build scalable, maintainable, and highly polished mobile applications for both iOS and Android platforms.',
-    },
-    {
       icon: <FiLayers className="text-2xl text-page-text" />,
       title: 'Full Stack Development',
       description: 'End-to-end frontend and backend development using modern technologies and robust architectural principles.',
@@ -23,6 +18,11 @@ export function Services() {
       icon: <FiServer className="text-2xl text-page-text" />,
       title: 'Backend & API Development',
       description: 'Secure REST APIs, database integration, authentication schemes, and robust cloud services setup.',
+    },
+    {
+      icon: <FiSmartphone className="text-2xl text-page-text" />,
+      title: 'Mobile Development',
+      description: 'Build scalable, maintainable, and highly polished mobile applications for both iOS and Android platforms with React Native.',
     },
     {
       icon: <FiCpu className="text-2xl text-page-text" />,

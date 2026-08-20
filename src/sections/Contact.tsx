@@ -82,7 +82,7 @@ export function Contact() {
                 Collaboration & Inquiries
               </h3>
               <p className="font-sans text-sm sm:text-base text-page-muted leading-relaxed mb-8">
-                Whether you're looking to hire a contract engineer, build a brand new mobile application, or refactor an AI-generated prototype, I'm always open to discussing new projects.
+                Whether you're looking to hire a contract engineer for frontend, backend, or mobile work, build a new product, or refactor an AI-generated prototype into production software, I'm always open to discussing new projects.
               </p>
             </div>
 

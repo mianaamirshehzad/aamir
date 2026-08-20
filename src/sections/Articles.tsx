@@ -27,7 +27,7 @@ export function Articles() {
 
           {/* Description */}
           <p className="font-sans text-base sm:text-lg text-page-muted leading-relaxed mb-8 max-w-xl mx-auto">
-            I regularly share engineering insights, React Native development experiences, and software architecture discussions on LinkedIn. Connect with me to stay updated on modern mobile development practices.
+            I regularly share engineering insights on full stack development, React Native, and software architecture on LinkedIn. Connect with me to stay updated on modern software engineering practices.
           </p>
 
           {/* CTA Button */}

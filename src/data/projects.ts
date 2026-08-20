@@ -1,10 +1,19 @@
 export type ProjectCategory = 'mobile' | 'web'
 
+export interface ProjectStack {
+  frontend?: string
+  backend?: string
+  database?: string
+  infrastructure?: string
+  integrations?: string
+}
+
 export interface Project {
   id: string
   name: string
   description: string
   techStack: string[]
+  stack?: ProjectStack
   links?: {
     appStore?: string
     googlePlay?: string
@@ -18,8 +27,15 @@ export const mobileProjects: Project[] = [
   {
     id: 'afrotech-connect',
     name: 'AfroTech Connect',
-    description: 'AfroTech Connect is a companion platform designed to enhance the conference experience by helping professionals engage with the AfroTech community, expand their network, discover opportunities and stay connected before, during and after the event.',
+    description:
+      'End-to-end conference networking platform with a React Native client for iOS and Android, Node.js services, and Firebase for authentication and data infrastructure. The Emitty SDK integration powers event discovery and professional connection features across the conference lifecycle.',
     techStack: ['React Native', 'Firebase', 'Node.js', 'Emitty SDK'],
+    stack: {
+      frontend: 'React Native',
+      backend: 'Node.js, Firebase',
+      infrastructure: 'Firebase',
+      integrations: 'Emitty SDK',
+    },
     links: {
       appStore: 'https://apps.apple.com/us/app/afrotech-connect/id6463799977',
       googlePlay: 'https://play.google.com/store/apps/details?id=com.afrotech'
@@ -28,8 +44,15 @@ export const mobileProjects: Project[] = [
   {
     id: 'ohmer',
     name: 'Ohmer',
-    description: 'Ohmer is an AI-powered real estate mobile app that helps users discover, analyze, and manage properties more efficiently. It provides smart property recommendations, neighborhood insights, and market data to support better buying, renting, and investment decisions in a single streamlined platform.',
+    description:
+      'AI-powered real estate platform with a React Native client, Node.js backend services, and Firebase infrastructure. ZumRails integration feeds property and market data into smart recommendations, neighborhood insights, and analysis that support buying, renting, and investment decisions on iOS and Android.',
     techStack: ['React Native', 'Firebase', 'Node.js', 'ZumRails'],
+    stack: {
+      frontend: 'React Native',
+      backend: 'Node.js, Firebase',
+      infrastructure: 'Firebase',
+      integrations: 'ZumRails API',
+    },
     links: {
       appStore: 'https://apps.apple.com/us/app/ohmer/id6737749613',
       googlePlay: 'https://play.google.com/store/apps/details?id=com.ohmer.android'
@@ -38,8 +61,14 @@ export const mobileProjects: Project[] = [
   {
     id: 'kno',
     name: 'KNO',
-    description: 'KNO simplifies the way professionals, clients and personal contacts stay connected in a world where people frequently change jobs, locations and communication channels.',
+    description:
+      'Professional connection management app built with a React Native client and Node.js services, backed by Firebase for authentication and data synchronization. It helps professionals maintain relationships as people change jobs, locations, and communication channels.',
     techStack: ['React Native', 'Firebase', 'Node.js'],
+    stack: {
+      frontend: 'React Native',
+      backend: 'Node.js, Firebase',
+      infrastructure: 'Firebase',
+    },
     // KNO doesn't have live store links listed, we can provide a default github or request info link
     links: {}
   }
@@ -49,8 +78,13 @@ export const webProjects: Project[] = [
   {
     id: 'parkers-mobile-mechanics',
     name: "Parker's Mobile Mechanics",
-    description: "Parker's Mobile Mechanics is a web platform for a Tulsa-based mobile auto repair service, built around honest work, fair pricing and on-location convenience. The site pairs a strong local brand presence with clear booking touchpoints and a 4.8-star reputation backed by hundreds of verified reviews.",
+    description:
+      "Production web platform for a Tulsa-based mobile auto repair business, built with React and Tailwind CSS and deployed on Vercel. The conversion-focused build pairs a strong local brand presence with clear booking touchpoints and review social proof.",
     techStack: ['React', 'Tailwind CSS', 'Vite'],
+    stack: {
+      frontend: 'React, Tailwind CSS',
+      infrastructure: 'Vercel',
+    },
     links: {
       website: 'https://parkers-mobile-mechanics.vercel.app/',
       youtube: 'https://www.youtube.com/watch?v=Sw4MWE_5GhA'
@@ -59,8 +93,13 @@ export const webProjects: Project[] = [
   {
     id: 'randys-automotive-alignment',
     name: "Randy's Automotive & Alignment",
-    description: "Randy's Automotive & Alignment is a premium web presence for a Tulsa automotive repair and alignment specialist, presenting wheel alignment, brake, oil change and diagnostics services through a clean, conversion-focused design backed by a 4.9-star customer rating.",
+    description:
+      "Production web platform for a Tulsa automotive repair and alignment specialist, built with React and Tailwind CSS and deployed on Vercel. Presents wheel alignment, brake, oil change, and diagnostics services through a clean, conversion-focused design backed by customer ratings.",
     techStack: ['React', 'Tailwind CSS', 'Vite'],
+    stack: {
+      frontend: 'React, Tailwind CSS',
+      infrastructure: 'Vercel',
+    },
     links: {
       website: 'https://randys-automotive-alignment.vercel.app/',
       youtube: 'https://www.youtube.com/watch?v=kTCXNLmJrJY'
@@ -69,8 +108,13 @@ export const webProjects: Project[] = [
   {
     id: 'abbott-luxury-automotive-repair',
     name: 'Abbott Luxury Automotive Repair',
-    description: 'Abbott Luxury Automotive Repair is a web platform for a Tulsa luxury auto care specialist, featuring transparent diagnostics, fair pricing, online appointment booking and social proof from verified customer reviews.',
+    description:
+      'Production web platform for a Tulsa luxury auto care specialist, built with React and Tailwind CSS and deployed on Vercel. Communicates transparent diagnostics and fair pricing with online appointment booking and social proof from verified customer reviews.',
     techStack: ['React', 'Tailwind CSS', 'Vite'],
+    stack: {
+      frontend: 'React, Tailwind CSS',
+      infrastructure: 'Vercel',
+    },
     links: {
       website: 'https://abbott-luxury-automotive-repair.vercel.app/'
     }

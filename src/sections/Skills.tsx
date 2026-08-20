@@ -1,42 +1,7 @@
 import { motion } from 'framer-motion'
+import { skills } from '../data/skills'
 
 export function Skills() {
-  const skills = [
-    {
-      category: 'Programming Languages',
-      items: ['JavaScript (ES6)', 'TypeScript', 'Java', 'Kotlin', 'SQL', 'OOP'],
-    },
-    {
-      category: 'Libraries & Frameworks',
-      items: [
-        'React Native',
-        'Redux',
-        'RESTful API',
-        'Firebase',
-        'Social Authentication',
-        'Google Cloud Platform (GCP)',
-        'Expo CLI',
-      ],
-    },
-    {
-      category: 'Tools & Platforms',
-      items: [
-        'Git',
-        'VS Code',
-        'IntelliJ IDEA',
-        'Xcode',
-        'Android Studio',
-        'Agile Development',
-        'CI/CD (CircleCI)',
-        'Copilot',
-        'Cursor',
-      ],
-    },
-    {
-      category: 'Databases',
-      items: ['MySQL', 'MongoDB'],
-    },
-  ]
 
   const containerVariants = {
     hidden: {},
@@ -90,7 +55,7 @@ export function Skills() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-15%' }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {skills.map((skillGroup, idx) => (
             <motion.div

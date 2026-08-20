@@ -7,8 +7,8 @@ export function PrototypeToProduction() {
     'Scalable architecture design',
     'Performance optimization',
     'Clean folder structures',
-    'Production-grade React Native patterns',
-    'Backend optimization',
+    'Production-grade React & React Native patterns',
+    'Backend, API & database optimization',
   ]
 
   const containerVariants = {

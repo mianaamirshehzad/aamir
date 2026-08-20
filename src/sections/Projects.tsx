@@ -20,6 +20,14 @@ const linkButtons: { key: 'appStore' | 'googlePlay' | 'github' | 'website' | 'yo
 const linkButtonClass =
   'flex items-center gap-2 px-4 py-2 text-xs font-semibold tracking-wider uppercase border border-page-border rounded-lg bg-page-bg hover:bg-page-text hover:text-page-bg transition-colors duration-200 cursor-pointer'
 
+const stackRows: { key: 'frontend' | 'backend' | 'database' | 'infrastructure' | 'integrations'; label: string }[] = [
+  { key: 'frontend', label: 'Frontend' },
+  { key: 'backend', label: 'Backend' },
+  { key: 'database', label: 'Database' },
+  { key: 'infrastructure', label: 'Infrastructure' },
+  { key: 'integrations', label: 'Integrations' },
+]
+
 function toEmbedUrl(url: string): string {
   const match = url.match(/[?&]v=([^&]+)/)
   return match ? `https://www.youtube.com/embed/${match[1]}` : url
@@ -209,17 +217,36 @@ export function Projects() {
                     </div>
 
                     <div>
-                      {/* Tech Stack Badges */}
-                      <div className="flex flex-wrap gap-2 mb-8">
-                        {project.techStack.map((tech) => (
-                          <span
-                            key={tech}
-                            className="px-3 py-1 text-xs font-medium text-page-text bg-page-bg border border-page-border rounded-md"
-                          >
-                            {tech}
-                          </span>
-                        ))}
-                      </div>
+                      {/* Engineering Stack */}
+                      {project.stack ? (
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 mb-8">
+                          {stackRows.map(({ key, label }) => {
+                            const value = project.stack?.[key]
+                            if (!value) return null
+                            return (
+                              <div key={key} className="text-left">
+                                <div className="text-[10px] font-semibold tracking-widest text-page-muted uppercase mb-0.5">
+                                  {label}
+                                </div>
+                                <div className="text-sm font-medium text-page-text">
+                                  {value}
+                                </div>
+                              </div>
+                            )
+                          })}
+                        </div>
+                      ) : (
+                        <div className="flex flex-wrap gap-2 mb-8">
+                          {project.techStack.map((tech) => (
+                            <span
+                              key={tech}
+                              className="px-3 py-1 text-xs font-medium text-page-text bg-page-bg border border-page-border rounded-md"
+                            >
+                              {tech}
+                            </span>
+                          ))}
+                        </div>
+                      )}
 
                       {/* Links & CTA Row */}
                       <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-page-border/55">

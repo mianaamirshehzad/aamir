@@ -1,6 +1,6 @@
 # Aamir Shehzad - Portfolio Website
 
-A premium, production-ready, minimalist black-and-white portfolio website designed for Aamir Shehzad, a React Native Engineer. Inspired by modern developer aesthetics (Vercel, Linear).
+A premium, production-ready, minimalist black-and-white portfolio website designed for Aamir Shehzad, a Software Engineer. Inspired by modern developer aesthetics (Vercel, Linear).
 
 ## Tech Stack
 
