@@ -4,24 +4,10 @@ export interface SkillCategory {
 }
 
 export const skills: SkillCategory[] = [
-  {
-    category: 'Frontend',
-    items: ['React', 'React Native', 'TypeScript', 'JavaScript (ES6)', 'HTML', 'CSS', 'Tailwind CSS', 'Redux'],
-  },
-  {
-    category: 'Backend',
-    items: ['Node.js', 'Express.js', 'REST APIs', 'Firebase', 'Social Authentication'],
-  },
-  {
-    category: 'Databases',
-    items: ['MySQL', 'MongoDB', 'SQL'],
-  },
-  {
-    category: 'Mobile',
-    items: ['React Native', 'Expo CLI', 'Xcode', 'Android Studio', 'Java', 'Kotlin', 'Firebase'],
-  },
-  {
-    category: 'Engineering & Tools',
-    items: ['Git', 'GitHub', 'VS Code', 'IntelliJ IDEA', 'CI/CD (CircleCI)', 'Google Cloud Platform (GCP)', 'Agile Development', 'Copilot', 'Cursor'],
-  },
+  { category: 'Mobile Development', items: ['React Native', 'TypeScript', 'Expo / EAS', 'React Navigation', 'Reanimated', 'Redux', 'Firebase Cloud Messaging', 'Android & iOS Release Workflows'] },
+  { category: 'Frontend Development', items: ['React', 'JavaScript (ES6+)', 'HTML', 'CSS', 'Tailwind CSS', 'Responsive UI'] },
+  { category: 'Backend & APIs', items: ['Node.js', 'Express.js', 'REST APIs', 'GraphQL', 'Socket.io', 'Authentication', 'Firebase'] },
+  { category: 'Databases & Integrations', items: ['SQL', 'MySQL', 'MongoDB', 'Third-party SDKs', 'Payment Integrations', 'Push Notifications'] },
+  { category: 'Tools & Delivery', items: ['Git', 'GitHub', 'Android Studio', 'Xcode', 'Gradle', 'CocoaPods', 'CircleCI', 'Agile Development'] },
+  { category: 'Additional Technologies', items: ['Java', 'Spring Boot', 'C# / .NET'] },
 ]
