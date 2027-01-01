@@ -110,8 +110,9 @@ export function Projects() {
             Case Studies
           </span>
           <h2 className="font-display font-bold text-3xl sm:text-4xl text-page-text mt-2">
-            Featured Projects
+            Selected Projects
           </h2>
+          <p className="font-sans text-page-muted mt-4 max-w-2xl leading-relaxed">A selection of mobile and web products, highlighting the platforms, integrations, and technologies used to deliver them.</p>
         </motion.div>
 
         {/* Category Toggle */}
