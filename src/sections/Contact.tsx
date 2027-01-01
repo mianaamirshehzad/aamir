@@ -63,7 +63,7 @@ export function Contact() {
             Get In Touch
           </span>
           <h2 className="font-display font-bold text-3xl sm:text-4xl text-page-text mt-2">
-            Let's Build Something Together
+            Discuss Your Project
           </h2>
         </motion.div>
 
@@ -82,7 +82,7 @@ export function Contact() {
                 Collaboration & Inquiries
               </h3>
               <p className="font-sans text-sm sm:text-base text-page-muted leading-relaxed mb-8">
-                Whether you're looking to hire a contract engineer for frontend, backend, or mobile work, build a new product, or refactor an AI-generated prototype into production software, I'm always open to discussing new projects.
+                Need a React Native feature built, an app issue investigated, or help integrating an API? Share a little about your product, the problem to solve, and your expected timeline. I can review the scope and discuss a practical next step.
               </p>
             </div>
 
