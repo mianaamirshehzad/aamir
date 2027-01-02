@@ -1,3 +1,13 @@
+import afroShot1 from '../assets/projects/afrotech/Screenshot-1.webp'
+import afroShot2 from '../assets/projects/afrotech/Screenshot-2.webp'
+import afroShot3 from '../assets/projects/afrotech/Screenshot-3.webp'
+import knoShot1 from '../assets/projects/kno/Screenshot-1.jpg'
+import knoShot2 from '../assets/projects/kno/Screenshot-2.jpg'
+import knoShot3 from '../assets/projects/kno/Screenshot-3.jpg'
+import knoShot4 from '../assets/projects/kno/Screenshot-4.jpg'
+import knoShot5 from '../assets/projects/kno/Screenshot-5.jpg'
+import knoShot6 from '../assets/projects/kno/Screenshot-6.jpg'
+
 export type ProjectCategory = 'mobile' | 'web'
 
 export interface ProjectStack {
@@ -13,6 +23,7 @@ export interface Project {
   name: string
   description: string
   techStack: string[]
+  screenshots?: string[]
   stack?: ProjectStack
   links?: {
     appStore?: string
@@ -29,6 +40,7 @@ export const mobileProjects: Project[] = [
     name: 'AfroTech Connect',
     description: 'A cross-platform conference networking product for iOS and Android. The React Native client works with Node.js services and Firebase authentication/data infrastructure, while the Emitty SDK supports event discovery and professional connections throughout the conference experience.',
     techStack: ['React Native', 'Firebase', 'Node.js', 'Emitty SDK'],
+    screenshots: [afroShot1, afroShot2, afroShot3],
     stack: { frontend: 'React Native', backend: 'Node.js, Firebase', infrastructure: 'Firebase', integrations: 'Emitty SDK' },
     links: { appStore: 'https://apps.apple.com/us/app/afrotech-connect/id6463799977', googlePlay: 'https://play.google.com/store/apps/details?id=com.afrotech' }
   },
@@ -45,6 +57,7 @@ export const mobileProjects: Project[] = [
     name: 'KNO',
     description: 'A professional connection management application built with a React Native client and Node.js services, using Firebase for authentication and data synchronization. The product helps people maintain professional relationships as contacts change roles, locations, and communication channels.',
     techStack: ['React Native', 'Firebase', 'Node.js'],
+    screenshots: [knoShot1, knoShot2, knoShot3, knoShot4, knoShot5, knoShot6],
     stack: { frontend: 'React Native', backend: 'Node.js, Firebase', infrastructure: 'Firebase' },
     links: {}
   }
