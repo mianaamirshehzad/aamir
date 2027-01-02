@@ -216,6 +216,39 @@ export function Projects() {
                       <p className="font-sans text-sm sm:text-base text-page-muted leading-relaxed mb-6 text-left">
                         {project.description}
                       </p>
+
+                      {/* App Screenshots */}
+                      {project.screenshots?.length ? (
+                        <div className="mb-7">
+                          <div className="flex items-center justify-between mb-3">
+                            <span className="text-[10px] font-semibold tracking-widest text-page-muted uppercase">
+                              App Screenshots
+                            </span>
+                            <span className="text-[10px] text-page-muted">
+                              {project.screenshots.length} screens
+                            </span>
+                          </div>
+                          <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
+                            {project.screenshots.map((screenshot, index) => (
+                              <a
+                                key={screenshot}
+                                href={screenshot}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`Open ${project.name} screenshot ${index + 1}`}
+                                className="block overflow-hidden rounded-lg border border-page-border bg-page-bg aspect-[3/5] focus:outline-none focus-visible:ring-2 focus-visible:ring-page-text"
+                              >
+                                <img
+                                  src={screenshot}
+                                  alt={`${project.name} app screen ${index + 1}`}
+                                  loading="lazy"
+                                  className="w-full h-full object-cover object-top transition-transform duration-300 hover:scale-105"
+                                />
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+                      ) : null}
                     </div>
 
                     <div>
